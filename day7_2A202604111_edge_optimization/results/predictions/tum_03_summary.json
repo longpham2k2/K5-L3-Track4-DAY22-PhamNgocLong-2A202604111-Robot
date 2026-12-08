@@ -1,0 +1,8 @@
+{
+  "frame_id": "tum_03",
+  "config": "torch_196_t4_fast_pc",
+  "depth_min_m": 0.48000651597976685,
+  "depth_median_m": 0.644423246383667,
+  "depth_max_m": 0.9625918865203857,
+  "point_count": 4800
+}

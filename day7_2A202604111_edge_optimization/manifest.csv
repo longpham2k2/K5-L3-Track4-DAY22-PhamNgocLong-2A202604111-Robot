@@ -1,0 +1,9 @@
+id,split,rgb,depth
+tum_00,dev,src/robot/tum_sample/rgb/1305031102.175304.png,src/robot/tum_sample/depth/1305031102.160407.png
+tum_01,dev,src/robot/tum_sample/rgb/1305031105.475280.png,src/robot/tum_sample/depth/1305031105.461421.png
+tum_02,dev,src/robot/tum_sample/rgb/1305031108.775493.png,src/robot/tum_sample/depth/1305031108.767031.png
+tum_03,test,src/robot/tum_sample/rgb/1305031112.079339.png,src/robot/tum_sample/depth/1305031112.070731.png
+tum_04,test,src/robot/tum_sample/rgb/1305031115.379166.png,src/robot/tum_sample/depth/1305031115.375054.png
+tum_05,test,src/robot/tum_sample/rgb/1305031118.679295.png,src/robot/tum_sample/depth/1305031118.675082.png
+tum_06,test,src/robot/tum_sample/rgb/1305031121.982926.png,src/robot/tum_sample/depth/1305031121.982935.png
+tum_07,test,src/robot/tum_sample/rgb/1305031125.279467.png,src/robot/tum_sample/depth/1305031125.286396.png

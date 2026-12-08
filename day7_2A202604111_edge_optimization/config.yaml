@@ -1,0 +1,42 @@
+topic: edge_optimization_3d
+student_id: 2A202604111
+seed: 42
+dataset: TUM RGB-D freiburg1_xyz (half resolution 320x240, depth scale 5000)
+splits:
+  dev: [tum_00, tum_01, tum_02]
+  test: [tum_03, tum_04, tum_05, tum_06, tum_07]
+intrinsics:
+  width: 320
+  height: 240
+  fx: 258.65
+  fy: 258.65
+  cx: 159.5
+  cy: 119.5
+roi_depth_m: [0.001, 5.0]
+model:
+  id: depth-anything/Depth-Anything-V2-Metric-Indoor-Small-hf
+  device: cpu
+configs:
+  - name: torch_392_t4
+    size: 392
+    threads: 4
+    subsample_step: 1
+  - name: torch_280_t4
+    size: 280
+    threads: 4
+    subsample_step: 1
+  - name: torch_196_t4
+    size: 196
+    threads: 4
+    subsample_step: 1
+  - name: torch_280_t1_stress
+    size: 280
+    threads: 1
+    subsample_step: 1
+  - name: torch_196_t4_fast_pc
+    size: 196
+    threads: 4
+    subsample_step: 4
+budget:
+  deadline_ms: 150.0
+  abs_rel_delta_max: 0.03
